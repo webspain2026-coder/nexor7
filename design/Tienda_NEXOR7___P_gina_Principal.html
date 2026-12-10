@@ -1,0 +1,849 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXOR7 | Tienda Online Oficial de Streetwear y Moda Urbana</title>
+  <meta name="description" content="NEXOR7: ropa urbana, streetwear y moda juvenil para hombre y niño. Chaquetas, chándals, sudaderas, camisetas y complementos con estilo propio.">
+  <meta name="theme-color" content="#111113">
+  <link rel="icon" href="../../images/nexor7_logo_icon.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e84025af7aede09a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C0001C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#930013',
+        'on-primary-container': '#FFDAD7',
+        'brand-red': '#E52931',
+        'secondary': '#E4E1E6',
+        'on-secondary': '#1B1B1E',
+        'surface': '#111113',
+        'surface-dim': '#0A0A0C',
+        'surface-container-low': '#1B1B1E',
+        'surface-container': '#242428',
+        'surface-container-high': '#303033',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#C8C5CA',
+        'outline': '#78767A',
+        'outline-variant': '#3A3A3F',
+        'inverse-surface': '#FFFFFF',
+        'inverse-on-surface': '#111113',
+        'error': '#FF5449',
+        'on-error': '#1F0001',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#052E16',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;family=Lexend:wght@400;500;600&amp;family=Reddit+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap;
+      direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Barra superior de ventajas -->
+    <div class="bg-surface-dim border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+          <span class="material-symbols-outlined text-label-lg text-brand-red" aria-hidden="true">local_shipping</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Envíos 24/48h a toda España</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-gutter-xs text-on-surface-variant">
+          <span class="material-symbols-outlined text-label-lg text-brand-red" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Pago Seguro</span>
+        </div>
+        <div class="hidden md:flex items-center gap-gutter-xs text-on-surface-variant">
+          <span class="material-symbols-outlined text-label-lg text-brand-red" aria-hidden="true">star</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Calidad Streetwear Garantizada</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+          <span class="material-symbols-outlined text-label-lg text-brand-red" aria-hidden="true">support_agent</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Atención Directa WhatsApp</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cabecera principal -->
+    <header class="sticky top-0 z-40 bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <!-- Botón menú móvil + Logo -->
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHOo1hyqFqMuya-7DMUVtVPlwZvGc6OWlccYATuA9_TujNIr5zcp8kVZzJVPHv2cWZaGpSi7zdyej4nS8Qcttm1ZeS9eiMIdVjX_xhobgFiIiDc9Ds7hr4Mfx8DjhL0Ov0YJSTVxU9xpOuGfW5n7D6GdCCYs9SNDT3WsDdmJB9FwPNCDX4xtdyx6OwFx5DZpGousYi8S8YJWD4tt18kl7en4iy7KmEJna_DrfCRe5RJaVtYWhwG6cejQ" alt="NEXOR7" class="h-10 w-auto rounded-sm object-contain" data-stitch-original-src="7b69702845ec98f5===../../images/nexor7_logo_dark.jpg">
+          </a>
+        </div>
+
+        <!-- Navegación escritorio -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-xs">
+          <a href="#inicio" data-design-text-token="label-lg" class="font-label text-label-lg bg-primary text-on-primary px-gutter-md py-gutter-xs rounded transition-colors duration-state-change">Inicio</a>
+          <a href="#tienda" onclick="filterCategory(&#39;Todos&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface px-gutter-sm py-gutter-xs rounded transition-colors duration-state-change">Tienda</a>
+          <a href="#tienda" onclick="filterCategory(&#39;Colección hombre&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface px-gutter-sm py-gutter-xs rounded transition-colors duration-state-change">Hombre</a>
+          <a href="#tienda" onclick="filterCategory(&#39;Colección niño&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface px-gutter-sm py-gutter-xs rounded transition-colors duration-state-change">Niño</a>
+          <a href="#novedades" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface px-gutter-sm py-gutter-xs rounded transition-colors duration-state-change">Novedades</a>
+          <a href="#ofertas" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface px-gutter-sm py-gutter-xs rounded transition-colors duration-state-change">Ofertas</a>
+          <a href="#contacto" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface px-gutter-sm py-gutter-xs rounded transition-colors duration-state-change">Contacto</a>
+        </nav>
+
+        <!-- Buscador + Acciones -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden md:flex relative items-center w-52 lg:w-60">
+            <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="search-input" type="search" oninput="handleSearch(this.value)" placeholder="Buscar prendas..." aria-label="Buscar productos" class="w-full bg-surface-container border border-outline-variant rounded pl-9 pr-gutter-sm py-gutter-xs text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-on-surface focus:ring-0">
+          </div>
+
+          <button type="button" onclick="openModal(&#39;admin-modal&#39;)" title="Panel de Administración" aria-label="Abrir panel de administración" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm h-10 rounded bg-surface-container text-on-surface border border-outline-variant hover:border-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-sm" class="hidden xl:inline font-label text-label-sm">Admin</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="openModal(&#39;auth-modal&#39;)" aria-label="Cuenta de usuario" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </button>
+
+          <button type="button" onclick="openCart()" aria-label="Abrir carrito de compra" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-gutter-xs rounded-full bg-primary text-on-primary tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">0</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil desplegable -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <div class="relative flex items-center w-full mb-gutter-xs">
+          <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" oninput="handleSearch(this.value)" placeholder="Buscar prendas NEXOR7..." class="w-full bg-surface-container border border-outline-variant rounded pl-9 pr-gutter-sm py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-on-surface focus:ring-0">
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <a href="#inicio" onclick="toggleMobileMenu()" class="px-gutter-sm py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg text-center">Inicio</a>
+          <a href="#tienda" onclick="filterCategory(&#39;Todos&#39;); toggleMobileMenu()" class="px-gutter-sm py-gutter-sm rounded bg-surface-container text-on-surface font-label text-label-lg text-center">Tienda</a>
+          <a href="#tienda" onclick="filterCategory(&#39;Colección hombre&#39;); toggleMobileMenu()" class="px-gutter-sm py-gutter-sm rounded bg-surface-container text-on-surface font-label text-label-lg text-center">Hombre</a>
+          <a href="#tienda" onclick="filterCategory(&#39;Colección niño&#39;); toggleMobileMenu()" class="px-gutter-sm py-gutter-sm rounded bg-surface-container text-on-surface font-label text-label-lg text-center">Niño</a>
+          <a href="#novedades" onclick="toggleMobileMenu()" class="px-gutter-sm py-gutter-sm rounded bg-surface-container text-on-surface font-label text-label-lg text-center">Novedades</a>
+          <a href="#ofertas" onclick="toggleMobileMenu()" class="px-gutter-sm py-gutter-sm rounded bg-surface-container text-on-surface font-label text-label-lg text-center">Ofertas</a>
+          <a href="#contacto" onclick="toggleMobileMenu()" class="col-span-2 px-gutter-sm py-gutter-sm rounded bg-surface-container text-on-surface font-label text-label-lg text-center">Contacto</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Banner principal Hero -->
+      <section id="inicio" class="relative overflow-hidden bg-surface-dim border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto relative min-h-[460px] lg:min-h-[540px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNUJo5cDN7_sKuFXyTf3wHAYiOl8zOinD6PFjoQCa8yR_Ru-vBsw3Xq66RDFSMMs-YaAPrD8j0hmNO2WC4WarCqJ1uLPG79TlIo-UhTw159h8zsyOQnA0XTFlQ6Z4lFKNIf_Jv91ueT4l_6zBIUggwOVspVsnC5Y9STVS1SLNGpjuJrijW4og_uwK5SN6lQqp6gpTw60W6_NIpMV5ZOy5kq9_BXFNb4UenzbkRP8FOfcX2jXUIWfC3" alt="Colección Streetwear NEXOR7 hombre y niño" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="e609f45078f1deb9===../../images/hero_streetwear.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/20"></div>
+          <div class="relative z-10 px-gutter-md lg:px-gutter-lg py-section max-w-xl flex flex-col items-start gap-gutter-md">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-brand-red text-on-surface uppercase tracking-wider">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">NUEVA COLECCIÓN URBANA</span>
+            </span>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface uppercase text-balance">
+              NEXOR7<br>ESTILO URBANO PARA TODOS
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+              Ropa urbana, streetwear y moda juvenil para hombre y niño. Prendas con actitud propia, cortes actuales y detalles góticos exclusivos.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#tienda" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md rounded hover:bg-primary-container transition-colors duration-state-change uppercase tracking-wide">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">COMPRAR AHORA</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+              <button type="button" onclick="openModal(&#39;admin-modal&#39;)" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container-high text-on-surface border border-outline-variant px-gutter-lg py-gutter-md rounded hover:border-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Configurar tienda</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ventajas de comprar en NEXOR7 -->
+      <section aria-label="Ventajas de comprar en NEXOR7" class="bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-brand-red shrink-0" aria-hidden="true">local_shipping</span>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Envíos Rápidos</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Entrega 24/48h en península</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-brand-red shrink-0" aria-hidden="true">lock</span>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pago Seguro</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pasarela cifrada y protegida</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-brand-red shrink-0" aria-hidden="true">autorenew</span>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Devoluciones Fáciles</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Cambios de talla sin complicaciones</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-brand-red shrink-0" aria-hidden="true">star</span>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Moda con Actitud</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Diseño urbano hombre y niño</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categorías -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface uppercase">Categorías</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Explora toda la colección urbana de NEXOR7.</p>
+          </div>
+          <button type="button" onclick="filterCategory(&#39;Todos&#39;)" class="font-label text-label-lg text-on-surface border-b border-brand-red hover:text-on-surface-variant">
+            Ver todo el catálogo
+          </button>
+        </div>
+
+        <div id="category-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- Renderizado dinámico de las 8 categorías -->
+        </div>
+      </section>
+
+      <!-- Productos Destacados / Catálogo Interactivo -->
+      <section id="tienda" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg pb-section">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface uppercase">
+              Productos Destacados
+            </h2>
+            <p id="active-filter-label" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Prendas originales configurables desde el panel de administración.
+            </p>
+          </div>
+          <button type="button" onclick="openModal(&#39;admin-modal&#39;)" class="inline-flex items-center gap-gutter-xs bg-surface-container border border-outline-variant text-on-surface px-gutter-md py-gutter-sm rounded hover:border-on-surface transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Editar precios y tallas</span>
+          </button>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Renderizado dinámico de productos -->
+        </div>
+      </section>
+
+      <!-- Novedades y Ofertas -->
+      <section id="novedades" class="bg-surface-container-low border-y border-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <article class="bg-surface-container border border-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-brand-red text-on-surface font-label text-label-sm uppercase">NOVEDADES</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface uppercase">Últimos Drops Streetwear</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Nuevas sudaderas con ribete contraste, chándals completos y camisetas oversize con tipografía gótica NEXOR7.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <a href="#tienda" onclick="filterBadge(&#39;Novedad&#39;)" class="inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded font-label text-label-lg hover:bg-primary-container transition-colors">
+                Ver novedades
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article id="ofertas" class="bg-surface-container border border-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-brand-red text-on-surface font-label text-label-sm uppercase">OFERTAS</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface uppercase">Packs y Promociones Activas</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Configura descuentos por temporada o packs de camiseta más bandolera directamente desde tu panel de gestión.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <a href="#tienda" onclick="filterBadge(&#39;Oferta&#39;)" class="inline-flex items-center gap-gutter-xs bg-surface-container-high border border-outline-variant text-on-surface px-gutter-lg py-gutter-sm rounded font-label text-label-lg hover:border-on-surface transition-colors">
+                Ver ofertas
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_offer</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página profesional -->
+    <footer id="contacto" class="bg-surface-dim border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHOo1hyqFqMuya-7DMUVtVPlwZvGc6OWlccYATuA9_TujNIr5zcp8kVZzJVPHv2cWZaGpSi7zdyej4nS8Qcttm1ZeS9eiMIdVjX_xhobgFiIiDc9Ds7hr4Mfx8DjhL0Ov0YJSTVxU9xpOuGfW5n7D6GdCCYs9SNDT3WsDdmJB9FwPNCDX4xtdyx6OwFx5DZpGousYi8S8YJWD4tt18kl7en4iy7KmEJna_DrfCRe5RJaVtYWhwG6cejQ" alt="NEXOR7" class="h-10 w-auto self-start rounded-sm object-contain" data-stitch-original-src="7b69702845ec98f5===../../images/nexor7_logo_dark.jpg">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Viste diferente, viste NEXOR7. Ropa urbana, streetwear y moda juvenil para hombre y niño.
+          </p>
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram NEXOR7" class="px-gutter-sm py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface hover:border-on-surface">Instagram</a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook NEXOR7" class="px-gutter-sm py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface hover:border-on-surface">Facebook</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok NEXOR7" class="px-gutter-sm py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface hover:border-on-surface">TikTok</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">Categorías</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface-variant">
+            <li><a href="#tienda" onclick="filterCategory(&#39;Camisetas&#39;)" class="hover:text-on-surface">Camisetas</a></li>
+            <li><a href="#tienda" onclick="filterCategory(&#39;Sudaderas&#39;)" class="hover:text-on-surface">Sudaderas</a></li>
+            <li><a href="#tienda" onclick="filterCategory(&#39;Chándals&#39;)" class="hover:text-on-surface">Chándals</a></li>
+            <li><a href="#tienda" onclick="filterCategory(&#39;Chaquetas&#39;)" class="hover:text-on-surface">Chaquetas</a></li>
+            <li><a href="#tienda" onclick="filterCategory(&#39;Pantalones&#39;)" class="hover:text-on-surface">Pantalones</a></li>
+            <li><a href="#tienda" onclick="filterCategory(&#39;Bolsos y complementos&#39;)" class="hover:text-on-surface">Bolsos y complementos</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">Colecciones y Tienda</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface-variant">
+            <li><a href="#tienda" onclick="filterCategory(&#39;Colección hombre&#39;)" class="hover:text-on-surface">Colección hombre</a></li>
+            <li><a href="#tienda" onclick="filterCategory(&#39;Colección niño&#39;)" class="hover:text-on-surface">Colección niño</a></li>
+            <li><button type="button" onclick="openModal(&#39;auth-modal&#39;)" class="hover:text-on-surface text-left">Mi cuenta / Registro</button></li>
+            <li><button type="button" onclick="openModal(&#39;admin-modal&#39;)" class="hover:text-on-surface text-left">Panel de administración</button></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">Atención al Cliente</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            WhatsApp directo: <span class="font-mono text-on-surface tabular-nums">+34 633 59 60 44</span>
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Pasarela de pago segura preparada para tarjeta, Bizum y transferencia.
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-outline-variant py-gutter-md px-gutter-md text-center">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+          © 2026 NEXOR7. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/34633596044?text=Hola%2C%20estoy%20interesado%20en%20un%20producto%20de%20NEXOR7.%20%C2%BFPod%C3%A9is%20darme%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp con NEXOR7" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-gutter-sm bg-whatsapp text-on-whatsapp px-gutter-md py-gutter-sm rounded-full border border-on-whatsapp/20 shadow-lg hover:scale-105 transition-transform duration-state-change">
+    <svg class="w-6 h-6 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.078-1.328-5.078-4.438-5.234-4.641-.156-.203-1.25-1.656-1.25-3.156s.781-2.234 1.063-2.547c.281-.313.609-.391.813-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"></path>
+    </svg>
+    <div class="flex flex-col leading-tight">
+      <span data-design-text-token="label-sm" class="font-mono text-mono-sm font-semibold tabular-nums">+34 633 59 60 44</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">¡Escríbenos!</span>
+    </div>
+  </a>
+
+  <!-- Cajón del Carrito -->
+  <aside id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end bg-surface-dim/80" aria-label="Carrito de compra">
+    <div class="w-full max-w-md bg-surface-container-low border-l border-outline-variant min-h-screen flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-md overflow-y-auto">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface uppercase">Tu Carrito NEXOR7</h2>
+          <button type="button" onclick="closeCart()" aria-label="Cerrar carrito" class="p-gutter-xs rounded hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="cart-items" class="flex flex-col gap-gutter-sm"></div>
+      </div>
+
+      <div class="border-t border-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-on-surface-variant">Subtotal</span>
+          <span id="cart-subtotal" class="font-mono text-mono-md text-on-surface tabular-nums">Configurable</span>
+        </div>
+        <button type="button" onclick="openCheckout()" class="w-full bg-primary text-on-primary py-gutter-md rounded font-label text-label-lg uppercase hover:bg-primary-container transition-colors">
+          Finalizar compra segura
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal Cuenta Usuario (Registro / Inicio de Sesión) -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-surface-dim/80 p-gutter-md">
+    <div class="w-full max-w-md bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-on-surface uppercase">Acceso Clientes NEXOR7</h2>
+        <button type="button" onclick="closeModal(&#39;auth-modal&#39;)" aria-label="Cerrar" class="p-gutter-xs rounded hover:bg-surface-container">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form onsubmit="event.preventDefault(); closeModal(&#39;auth-modal&#39;);" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant">Correo electrónico</span>
+          <input type="email" required placeholder="tu@correo.com" class="bg-surface-container border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-on-surface focus:ring-0">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant">Contraseña</span>
+          <input type="password" required placeholder="••••••••" class="bg-surface-container border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-on-surface focus:ring-0">
+        </label>
+        <button type="submit" class="w-full bg-primary text-on-primary py-gutter-sm rounded font-label text-label-lg uppercase hover:bg-primary-container">Iniciar sesión / Registrarse</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Panel de Administración (Precios, Tallas y Stock Configurables) -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-surface-dim/80 p-gutter-md">
+    <div class="w-full max-w-2xl bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface uppercase">Panel de Administración NEXOR7</h2>
+          <p class="font-body text-body-md text-on-surface-variant">Edita precios, tallas disponibles y stock sin datos inventados.</p>
+        </div>
+        <button type="button" onclick="closeModal(&#39;admin-modal&#39;)" aria-label="Cerrar panel" class="p-gutter-xs rounded hover:bg-surface-container">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="admin-product-list" class="flex flex-col gap-gutter-md"></div>
+      <div class="flex justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+        <button type="button" onclick="saveAdminChanges()" class="bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded font-label text-label-lg uppercase hover:bg-primary-container">Guardar cambios</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Ficha Individual de Producto -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-surface-dim/80 p-gutter-md">
+    <div id="detail-modal-body" class="w-full max-w-2xl bg-surface-container-low border border-outline-variant rounded-md overflow-hidden"></div>
+  </div>
+
+  <!-- Modal Checkout Pasarela Segura -->
+  <div id="checkout-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-surface-dim/80 p-gutter-md">
+    <div class="w-full max-w-md bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-on-surface uppercase">Finalizar Pedido</h2>
+        <button type="button" onclick="closeModal(&#39;checkout-modal&#39;)" aria-label="Cerrar" class="p-gutter-xs rounded hover:bg-surface-container">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-on-surface-variant">Estructura lista para conectar con tu pasarela de pago (Stripe / Redsys / Bizum).</p>
+      <form onsubmit="event.preventDefault(); completeOrder();" class="flex flex-col gap-gutter-sm">
+        <input type="text" required placeholder="Nombre completo" class="bg-surface-container border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md text-on-surface">
+        <input type="text" required placeholder="Dirección de envío en España" class="bg-surface-container border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md text-on-surface">
+        <button type="submit" class="w-full bg-primary text-on-primary py-gutter-md rounded font-label text-label-lg uppercase mt-gutter-xs hover:bg-primary-container">Confirmar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="33f3705f9095805f===../../images/prod_chaqueta_puffer.jpg|||59aed408f5229779===../../images/prod_chandals_rojo.jpg|||90d70711d1ce4b75===../../images/prod_sudadera_nino.jpg|||a42e0670a2c8d375===../../images/prod_camiseta_bolso.jpg">
+    const CATEGORIES = [
+      'Camisetas', 'Sudaderas', 'Chándals', 'Chaquetas',
+      'Pantalones', 'Bolsos y complementos', 'Colección hombre', 'Colección niño'
+    ];
+
+    const products = [
+      {
+        id: 'p1',
+        name: 'Chaqueta Puffer Gothic NEXOR7',
+        category: 'Chaquetas',
+        collection: 'Colección hombre',
+        badge: 'Destacado',
+        description: 'Chaqueta acolchada urbana negra con tipografía gótica NEXOR7 y estrellas en el pecho.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBvuwVjrRAFhcqRzaiR4XeAghM4BJhdnGocxesA8DVQevP95Xm2JsxbP3Txd5E1P8kjwtLPoVgJ6LS09LDE6dFihd1FSO5qHDJ9ja6fMyo4sraObQNMPTp084hPsBkDh-1LIRJXE6EIfaRNeJj6soKiuqHJgCDJG0IBrIlTztoE4QaNgaUatJbJzSc8vlP2cyTCR-cXT-ZEN7mno4Apo4zE235aMejihkyUsQ8dPoPRWS79dHAw2Zgx2SUakBNY',
+        price: '',
+        sizes: ['S', 'M', 'L', 'XL'],
+        stock: 'Configurable'
+      },
+      {
+        id: 'p2',
+        name: 'Chándal Completo Rojo NEXOR7',
+        category: 'Chándals',
+        collection: 'Colección hombre',
+        badge: 'Novedad',
+        description: 'Conjunto de sudadera con capucha y cremallera + pantalón jogger rojo intenso con logo NEXOR7.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBISY5xVogX_t0QA5T6ZsV4DO_s-nHPSf5mrCCHRxGbIpBXoQVLABr51r25H8tb2khgxozhZ47mrJfN_GUAmUPILrqUaql7penUklyag0YC5EhUBxNwRQIpWrOjzXvB_1CIDLzjTtNiq24fyGxtU1uErFYOJvyWIMbs7_DjRP2VrMRAdFvFDrktz03zKFWlpiztBZ3k_VRcfdvql2UA327_sexBGNSgRUsfbaF99sWtRkHphIjkkkcq_ZM_sw',
+        price: '',
+        sizes: ['S', 'M', 'L', 'XL'],
+        stock: 'Configurable'
+      },
+      {
+        id: 'p3',
+        name: 'Sudadera Niño Piping NEXOR7',
+        category: 'Sudaderas',
+        collection: 'Colección niño',
+        badge: 'Destacado',
+        description: 'Sudadera negra juvenil con capucha, ribete blanco en mangas y estampado gótico NEXOR7.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCelXAbdh7Saxy-koiYYJkvvJ5CjMfc2xwJOV1EjA5McXHalVPn1jrsO4kolCZ9kMaaGKzDcr5EFx2fRSBssvwlKp3rTclCtTlqRb5F2kTZvgxCgQ2e_TcIF9dr2JLH0SZH6Dq_MQ4IyqtB50qaU8-pI0Ehg9Z12PD9cEs3VgFwlxQsWaaOMr-8jfMUMEl12n0-QQlynjewxpUf3nCHNbUmkwKi5ErmCcK5qABr5FpmcZlq1-7RKv8WAKFwGA',
+        price: '',
+        sizes: ['6-8', '8-10', '10-12', '12-14'],
+        stock: 'Configurable'
+      },
+      {
+        id: 'p4',
+        name: 'Camiseta Oversize + Bandolera NEXOR7',
+        category: 'Camisetas',
+        collection: 'Bolsos y complementos',
+        badge: 'Oferta',
+        description: 'Camiseta negra efecto spray con gráfico NEXOR7 y bandolera urbana con correa estampada.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCsQLG2sS0ZLnWTCXFPr1UGFMeaDdJub_n0EDLPdmgIBAehTMpVmcjzmiqxnnhp4H8KyvppWuyT0-mGJQBbypIzwVZsW4TgTLX2FrtMOfcFEN2OJz278EzBb6FIGuqu-qmCyUG15iGztlIo8miGVbR6XUOgApQlQWJN0AIQ1_XS8SPLVhI3kBjKmPGegCmHpS3x76LwAdabBLcC9_9f23Hm6XbRwgHBpzTjsrjm-nwyTdCZqGJqR5_78FgvuQ',
+        price: '',
+        sizes: ['S', 'M', 'L', 'XL'],
+        stock: 'Configurable'
+      }
+    ];
+
+    let activeCategory = 'Todos';
+    let activeBadge = '';
+    let searchQuery = '';
+    let cart = [];
+    const selectedState = {};
+    products.forEach(p => { selectedState[p.id] = { size: p.sizes[0] || 'Única', qty: 1 }; });
+
+    function renderCategories() {
+      const grid = document.getElementById('category-grid');
+      grid.innerHTML = CATEGORIES.map(cat => {
+        const isActive = activeCategory === cat;
+        return `
+          <a
+            href="#tienda"
+            onclick="filterCategory('${cat}')"
+            data-component-id="card-interactive"
+            data-component-type="card"
+            data-component-variant="interactive"
+            class="group flex items-center justify-between gap-gutter-xs p-gutter-md rounded-md border transition-colors duration-state-change ${isActive ? 'bg-primary border-primary text-on-primary' : 'bg-surface-container border-outline-variant text-on-surface hover:border-on-surface'}"
+          >
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase min-w-0">${cat}</span>
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">arrow_forward</span>
+          </a>
+        `;
+      }).join('');
+    }
+
+    function formatPrice(price) {
+      if (!price || String(price).trim() === '') return 'Precio configurable';
+      return `${price} €`;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('product-grid');
+      const filtered = products.filter(p => {
+        const matchCat = activeCategory === 'Todos' || p.category === activeCategory || p.collection === activeCategory;
+        const matchBadge = !activeBadge || p.badge === activeBadge;
+        const matchSearch = !searchQuery || p.name.toLowerCase().includes(searchQuery) || p.description.toLowerCase().includes(searchQuery) || p.category.toLowerCase().includes(searchQuery);
+        return matchCat && matchBadge && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-surface-container border border-outline-variant rounded-md p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+            <p class="font-title text-title-lg text-on-surface">No hay prendas en esta selección todavía</p>
+            <button type="button" onclick="filterCategory('Todos')" class="bg-primary text-on-primary px-gutter-md py-gutter-sm rounded font-label text-label-lg">Ver todos los productos</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const state = selectedState[p.id];
+        return `
+          <article
+            data-component-id="card-action"
+            data-component-type="card"
+            data-component-variant="action"
+            class="bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[3/4] bg-surface-container overflow-hidden cursor-pointer" onclick="openDetail('${p.id}')">
+              <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-surface-enter" />
+              <span class="absolute top-3 left-3 px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-brand-red text-on-surface font-label text-label-sm uppercase">${p.badge}</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h3 onclick="openDetail('${p.id}')" class="font-title text-title-md text-on-surface cursor-pointer hover:text-brand-red">${p.name}</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">${p.description}</p>
+              <div class="font-mono text-mono-md text-on-surface tabular-nums">${formatPrice(p.price)}</div>
+
+              <!-- Selector de tallas -->
+              <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+                ${p.sizes.map(s => `
+                  <button
+                    type="button"
+                    onclick="selectSize('${p.id}', '${s}')"
+                    class="px-gutter-sm py-gutter-xs rounded-sm font-mono text-mono-sm border transition-colors ${state.size === s ? 'bg-inverse-surface text-inverse-on-surface border-inverse-surface' : 'bg-surface-container text-on-surface-variant border-outline-variant hover:border-on-surface'}"
+                  >${s}</button>
+                `).join('')}
+              </div>
+
+              <!-- Selector de cantidad -->
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant">Cantidad</span>
+                <div class="inline-flex items-center border border-outline-variant rounded bg-surface-container">
+                  <button type="button" onclick="changeQty('${p.id}', -1)" aria-label="Reducir cantidad" class="px-gutter-sm py-gutter-xs text-on-surface">-</button>
+                  <span class="px-gutter-sm font-mono text-mono-sm tabular-nums">${state.qty}</span>
+                  <button type="button" onclick="changeQty('${p.id}', 1)" aria-label="Aumentar cantidad" class="px-gutter-sm py-gutter-xs text-on-surface">+</button>
+                </div>
+              </div>
+            </div>
+
+            <footer class="p-gutter-md pt-0 flex flex-col gap-gutter-xs">
+              <button
+                type="button"
+                onclick="addToCart('${p.id}')"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs bg-surface-container-high text-on-surface border border-outline-variant py-gutter-sm px-gutter-md rounded font-label text-label-lg hover:border-on-surface transition-colors"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span>Añadir al carrito</span>
+              </button>
+              <button
+                type="button"
+                onclick="buyNow('${p.id}')"
+                class="w-full bg-primary text-on-primary py-gutter-sm px-gutter-md rounded font-label text-label-lg uppercase hover:bg-primary-container transition-colors"
+              >
+                Comprar ahora
+              </button>
+            </footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function filterCategory(cat) {
+      activeCategory = cat;
+      activeBadge = '';
+      document.getElementById('active-filter-label').textContent = cat === 'Todos'
+        ? 'Prendas originales configurables desde el panel de administración.'
+        : `Mostrando categoría: ${cat}`;
+      renderCategories();
+      renderProducts();
+    }
+
+    function filterBadge(badge) {
+      activeCategory = 'Todos';
+      activeBadge = badge;
+      document.getElementById('active-filter-label').textContent = `Mostrando sección: ${badge}`;
+      renderCategories();
+      renderProducts();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val.trim().toLowerCase();
+      renderProducts();
+    }
+
+    function selectSize(id, size) {
+      selectedState[id].size = size;
+      renderProducts();
+    }
+
+    function changeQty(id, delta) {
+      selectedState[id].qty = Math.max(1, selectedState[id].qty + delta);
+      renderProducts();
+    }
+
+    function addToCart(id) {
+      const p = products.find(item => item.id === id);
+      const st = selectedState[id];
+      const existing = cart.find(c => c.id === id && c.size === st.size);
+      if (existing) {
+        existing.qty += st.qty;
+      } else {
+        cart.push({ id: p.id, name: p.name, image: p.image, price: p.price, size: st.size, qty: st.qty });
+      }
+      updateCartUI();
+      openCart();
+    }
+
+    function buyNow(id) {
+      addToCart(id);
+      closeCart();
+      openCheckout();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-count-badge').querySelector('span').textContent = totalItems;
+      const list = document.getElementById('cart-items');
+      if (cart.length === 0) {
+        list.innerHTML = `<p class="font-body text-body-md text-on-surface-variant py-gutter-lg text-center">Tu carrito está vacío.</p>`;
+      } else {
+        list.innerHTML = cart.map((item, idx) => `
+          <div class="flex items-center gap-gutter-sm bg-surface-container p-gutter-sm rounded border border-outline-variant">
+            <img src="${item.image}" alt="${item.name}" class="w-16 h-20 object-cover rounded-sm" />
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-on-surface">${item.name}</p>
+              <p class="font-mono text-mono-sm text-on-surface-variant">Talla: ${item.size} · Cant: ${item.qty}</p>
+              <p class="font-mono text-mono-sm text-on-surface">${formatPrice(item.price)}</p>
+            </div>
+            <button type="button" onclick="removeFromCart(${idx})" aria-label="Eliminar" class="p-gutter-xs text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        `).join('');
+      }
+      const hasNumericPrices = cart.length > 0 && cart.every(i => i.price && !isNaN(parseFloat(i.price)));
+      const subtotal = hasNumericPrices
+        ? `${cart.reduce((s, i) => s + parseFloat(i.price) * i.qty, 0).toFixed(2)} €`
+        : 'Configurable en Admin';
+      document.getElementById('cart-subtotal').textContent = subtotal;
+    }
+
+    function removeFromCart(idx) {
+      cart.splice(idx, 1);
+      updateCartUI();
+    }
+
+    function openDetail(id) {
+      const p = products.find(item => item.id === id);
+      const body = document.getElementById('detail-modal-body');
+      body.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2">
+          <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover max-h-96" />
+          <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-primary text-on-primary font-label text-label-sm uppercase">${p.badge}</span>
+                <button type="button" onclick="closeModal('detail-modal')" aria-label="Cerrar ficha" class="p-gutter-xs rounded hover:bg-surface-container">
+                  <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                </button>
+              </div>
+              <h2 class="font-headline text-headline-md text-on-surface uppercase">${p.name}</h2>
+              <p class="font-mono text-mono-md text-on-surface">${formatPrice(p.price)}</p>
+              <p class="font-body text-body-md text-on-surface-variant">${p.description}</p>
+              <p class="font-mono text-mono-sm text-on-surface-variant">Tallas: ${p.sizes.join(', ')} · Stock: ${p.stock}</p>
+            </div>
+            <button type="button" onclick="addToCart('${p.id}'); closeModal('detail-modal')" class="w-full bg-primary text-on-primary py-gutter-sm rounded font-label text-label-lg uppercase hover:bg-primary-container">Añadir al carrito</button>
+          </div>
+        </div>
+      `;
+      openModal('detail-modal');
+    }
+
+    function renderAdminList() {
+      const container = document.getElementById('admin-product-list');
+      container.innerHTML = products.map(p => `
+        <div class="bg-surface-container border border-outline-variant rounded p-gutter-md grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm items-center">
+          <div class="font-title text-title-md text-on-surface">${p.name}</div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant">Precio (€)</span>
+            <input id="admin-price-${p.id}" type="text" value="${p.price}" placeholder="Ej. 49.95" class="bg-surface-container-low border border-outline-variant rounded px-gutter-sm py-gutter-xs text-body-md text-on-surface" />
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant">Tallas (separadas por coma)</span>
+            <input id="admin-sizes-${p.id}" type="text" value="${p.sizes.join(', ')}" class="bg-surface-container-low border border-outline-variant rounded px-gutter-sm py-gutter-xs text-body-md text-on-surface" />
+          </label>
+        </div>
+      `).join('');
+    }
+
+    function saveAdminChanges() {
+      products.forEach(p => {
+        const priceInput = document.getElementById(`admin-price-${p.id}`).value.trim();
+        const sizesInput = document.getElementById(`admin-sizes-${p.id}`).value.split(',').map(s => s.trim()).filter(Boolean);
+        p.price = priceInput;
+        if (sizesInput.length > 0) {
+          p.sizes = sizesInput;
+          selectedState[p.id].size = sizesInput[0];
+        }
+      });
+      renderProducts();
+      updateCartUI();
+      closeModal('admin-modal');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+    function openCart() {
+      document.getElementById('cart-drawer').classList.remove('hidden');
+    }
+    function closeCart() {
+      document.getElementById('cart-drawer').classList.add('hidden');
+    }
+    function openCheckout() {
+      closeModal('detail-modal');
+      openModal('checkout-modal');
+    }
+    function completeOrder() {
+      cart = [];
+      updateCartUI();
+      closeModal('checkout-modal');
+    }
+    function openModal(id) {
+      if (id === 'admin-modal') renderAdminList();
+      document.getElementById(id).classList.remove('hidden');
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    renderCategories();
+    renderProducts();
+    updateCartUI();
+  </script>
+
+
+</body></html>

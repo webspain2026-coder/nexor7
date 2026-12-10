@@ -1,0 +1,6 @@
+{
+  "name": "NEXOR7 | Tienda Online Oficial de Streetwear y Moda Urbana",
+  "description": "NEXOR7: ropa urbana, streetwear y moda juvenil para hombre y niño. Chaquetas, chándals, sudaderas, camisetas y complementos con estilo propio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
